@@ -10,8 +10,12 @@ choices = {1: "Add Expense" , 2: "View All Expense" , 3: "Search Expense" , 4:"U
 match budget:
     case 1:
         #here you add your expense 
-        expenses = {
+        expense = {
             "name" = name,
             "amount" = amount,
             "category" = category
-        }  
+        }
+
+    
+
+
