@@ -18,7 +18,7 @@ while True:
                     "amount" : amount,
                     "category" : category
                 }
-                expense.append(expenses)
+                expenses.append(expense)
                 total_expenses += amount
 
                 print("expenses added successfully")
