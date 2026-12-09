@@ -14,9 +14,9 @@ while True:
                 amount = float(input("enter your amount"))
                 category = input("enter your category")
                 expense = {
-                    "name" == name,
-                    "amount" == amount,
-                    "category" == category
+                    "name" : name,
+                    "amount" : amount,
+                    "category" : category
                 }
                 expense.add(expenses)
                 total_expenses += amount
