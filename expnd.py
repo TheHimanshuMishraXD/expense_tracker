@@ -11,7 +11,7 @@ while True:
             case 1:
                 #here you add your expense 
                 expense = {
-                    "name" = name,
+                    "name" == name,
                     "amount" = amount,
                     "category" = category
                 }
