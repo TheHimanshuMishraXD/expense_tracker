@@ -10,9 +10,9 @@ while True:
     match budget:
             case 1:
                 #here you add your expense
-                name = input("enter your name")
-                amount = float(input("enter your amount"))
-                category = input("enter your category")
+                name = input("enter your name:\n")
+                amount = float(input("enter your amount:\n"))
+                category = input("enter your category:\n")
                 expense = {
                     "name" : name,
                     "amount" : amount,
