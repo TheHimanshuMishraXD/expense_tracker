@@ -18,6 +18,9 @@ match budget:
         expense.append(expenses)
         total_expenses += amount
 
+        print("expenses added successfully")
+
+
     
 
 
