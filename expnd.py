@@ -15,6 +15,7 @@ match budget:
             "amount" = amount,
             "category" = category
         }
+        expense.append(expenses)
 
     
 
