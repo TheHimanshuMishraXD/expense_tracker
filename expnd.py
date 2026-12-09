@@ -24,6 +24,7 @@ while True:
                 print(expense)
 
                 print("expenses added successfully")
+                break;
 
 
     
