@@ -7,7 +7,7 @@ total_expense = 0
 expenses = []
 while True:
     choices = {1: "Add Expense" , 2: "View All Expense" , 3: "Search Expense" , 4:"Update Income" , 5:"Delete Expense" , 6: "Monthly Expense" , 7: "Category Report" , 8: "Exit"  }
-    match choice:
+    match choices:
             case 1:
                 #here you add your expense
                 name = input("enter your name")
