@@ -20,8 +20,8 @@ while True:
                 }
                 expenses.append(expense)
                 total_expense += amount
-                
-                print(total_expense)
+
+                print(expense)
 
                 print("expenses added successfully")
 
