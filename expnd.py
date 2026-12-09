@@ -16,7 +16,7 @@ match budget:
             "category" = category
         }
         expense.append(expenses)
-        total_amount = expenses
+        total_expenses += amount
 
     
 
