@@ -1,3 +1,3 @@
 # here we begin the project 
 
-print("----------welcome TO Y")
+print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
