@@ -7,18 +7,18 @@ total_expense = 0
 expenses = []
 while True:
     choices = {1: "Add Expense" , 2: "View All Expense" , 3: "Search Expense" , 4:"Update Income" , 5:"Delete Expense" , 6: "Monthly Expense" , 7: "Category Report" , 8: "Exit"  }
-match budget:
-    case 1:
-        #here you add your expense 
-        expense = {
-            "name" = name,
-            "amount" = amount,
-            "category" = category
-        }
-        expense.append(expenses)
-        total_expenses += amount
+        match budget:
+            case 1:
+                #here you add your expense 
+                expense = {
+                    "name" = name,
+                    "amount" = amount,
+                    "category" = category
+                }
+                expense.append(expenses)
+                total_expenses += amount
 
-        print("expenses added successfully")
+                print("expenses added successfully")
 
 
     
