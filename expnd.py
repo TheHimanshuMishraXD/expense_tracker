@@ -11,7 +11,7 @@ while True:
             case 1:
                 #here you add your expense
                 name = input("enter your name")
-                amount = int(input("enter your amount"))
+                amount = float(input("enter your amount"))
                 category = input("enter your category")
                 expense = {
                     "name" == name,
