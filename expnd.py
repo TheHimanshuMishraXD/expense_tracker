@@ -1,5 +1,5 @@
 # here we begin the project 
 
 print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
-print()
+print("1. Add Expense " , "2.View All expense")
 budget = int(input("Enter Your Today's Budget:\n"))
