@@ -12,8 +12,8 @@ while True:
                 #here you add your expense 
                 expense = {
                     "name" == name,
-                    "amount" = amount,
-                    "category" = category
+                    "amount" == amount,
+                    "category" == category
                 }
                 expense.append(expenses)
                 total_expenses += amount
