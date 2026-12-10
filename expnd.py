@@ -28,7 +28,7 @@ while True:
 
             case 2:
                 #here you show your all expense
-                print(expense)
+                print(expenses)
 
 
     
