@@ -21,13 +21,14 @@ while True:
                 expenses.append(expense)
                 total_expense += amount
 
-                print(expense)
+                #print(expense)
 
                 print("expenses added successfully")
                 break;
 
             case 2:
-                
+                #here you show your all expense
+                print(expense)
 
 
     
