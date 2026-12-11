@@ -29,6 +29,14 @@ while True:
             case 2:
                 #here you show your all expense
                 print(expenses)
+                if len(expenses) == 0:
+                    print("no expenses found!!")
+                
+                else:
+                    for expense in expenses:
+                        print("name:", expense["name"])
+                        print("amount:", expense["amount"])
+                        print("category:",expense["category"])
 
 
     
