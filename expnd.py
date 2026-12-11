@@ -28,7 +28,7 @@ while True:
 
             case 2:
                 #here you show your all expense
-                print(expenses)
+                #print(expenses)
                 if len(expenses) == 0:
                     print("no expenses found!!")
                 
