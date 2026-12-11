@@ -64,7 +64,11 @@ while True:
                         found = True
 
                     if found == False:
-                        print("expense not found!") 
+                        print("expense not found!")
+
+             case 4:
+                up_amount = int(input("enter the amount you want to update"))
+                total_expense += up_amount
 
                     
                         
