@@ -67,8 +67,8 @@ while True:
                         print("expense not found!")
 
              case 4:
-                up_amount = int(input("enter the amount you want to update"))
-                newamount = budget
+                up_amount = float(input("enter the amount you want to update"))
+                budget = up_amount
                 print("your budget is updated successfully")
 
 
