@@ -37,7 +37,7 @@ while True:
                         print("name:", expense["name"])
                         print("amount:", expense["amount"])
                         print("category:",expense["category"])
-                      break;
+                    break
 
 
     
