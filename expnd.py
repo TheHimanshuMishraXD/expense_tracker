@@ -46,6 +46,8 @@ while True:
                          print("category:",expense["category"])
 
                          print("Total expenses:", len(expenses))
+                         print("total amount spent:", total_expense)
+                         print("remaning budget:", budget-total_expense)
 
                     
                         
