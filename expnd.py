@@ -24,7 +24,7 @@ while True:
                 #print(expense)
 
                 print("expenses added successfully")
-                #break;
+                break;
 
             case 2:
                 #here you show your all expense
