@@ -1,10 +1,10 @@
 # # here we begin the project 
 
-# print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
-# budget = int(input("Enter Your Today's Budget:\n"))
-# total_expense = 0
-# expenses = []
-# while True:
+print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
+budget = int(input("Enter Your Today's Budget:\n"))
+total_expense = 0
+expenses = []
+while True:
     print("\n1. Add Expense")
     print("2. View All Expenses")
     print("3. Search Expense")
@@ -13,37 +13,37 @@
     print("6. Monthly Expense")
     print("7. Category Report")
     print("8. Exit")
-#     choice = int(input("enter your choice"))
-#     match choice:
-#             case 1:
-#                 #here you add your expense
-#                 name = input("enter your name:\n")
-#                 amount = float(input("enter your amount:\n"))
-#                 category = input("enter your category:\n")
-#                 expense = {
-#                     "name" : name,
-#                     "amount" : amount,
-#                     "category" : category
-#                 }
-#                 expenses.append(expense)
-#                 total_expense += amount
+    choice = int(input("enter your choice"))
+     match choice:
+             case 1:
+                 #here you add your expense
+                 name = input("enter your name:\n")
+                 amount = float(input("enter your amount:\n"))
+                 category = input("enter your category:\n")
+                 expense = {
+                     "name" : name,
+                     "amount" : amount,
+                     "category" : category
+                 }
+                 expenses.append(expense)
+                 total_expense += amount
 
-#                 #print(expense)
+                 #print(expense)
 
-#                 print("expenses added successfully")
-#                 #break;
+                 print("expenses added successfully")
+                 #break;
 
-#             case 2:
-#                 #here you show your all expense
-#                 #print(expenses)
-#                 if len(expenses) == 0:
-#                     print("no expenses found!!")
+             case 2:
+                 #here you show your all expense
+                 #print(expenses)
+                 if len(expenses) == 0:
+                     print("no expenses found!!")
                 
-#                 else:
-#                     for expense in expenses:
-#                         print("name:", expense["name"])
-#                         print("amount:", expense["amount"])
-#                         print("category:",expense["category"])
+                 else:
+                     for expense in expenses:
+                         print("name:", expense["name"])
+                         print("amount:", expense["amount"])
+                         print("category:",expense["category"])
                         
 
 
