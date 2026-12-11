@@ -49,6 +49,19 @@ while True:
                          print("total amount spent:", total_expense)
                          print("remaning budget:", budget-total_expense)
 
+             case 3:
+                #here yo can search your expense guys
+                search_name = input("enter your expense name:\n")
+                found = False
+
+                for expense in expenses:
+                    if expense("name") == search_name.lower():
+                        print("expense found!")
+                        print("name:", expense["name"])
+                        print("amount",expense["amount"])
+                        print("category:", expense["category"])
+                         
+
                     
                         
 
