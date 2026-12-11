@@ -52,7 +52,7 @@ while True:
              case 3:
                 #here yo can search your expense guys
                 search_name = input("enter your expense name:\n")
-                found = False
+                #found = False
 
                 for expense in expenses:
                     if expense["name"].lower == search_name.lower():
