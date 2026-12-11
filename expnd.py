@@ -14,7 +14,7 @@ while True:
     print("7. Category Report")
     print("8. Exit")
     choice = int(input("enter your choice"))
-     match choice:
+    match choice:
              case 1:
                  #here you add your expense
                  name = input("enter your name:\n")
@@ -44,6 +44,9 @@ while True:
                          print("name:", expense["name"])
                          print("amount:", expense["amount"])
                          print("category:",expense["category"])
+
+                         print("Total expenses:", total_expense)
+                    
                         
 
 
