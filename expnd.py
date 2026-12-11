@@ -45,7 +45,8 @@ while True:
                          print("amount:", expense["amount"])
                          print("category:",expense["category"])
 
-                         print("Total expenses:", total_expense)
+                         print("Total expenses:", len(expenses))
+
                     
                         
 
