@@ -68,7 +68,8 @@ while True:
 
              case 4:
                 up_amount = int(input("enter the amount you want to update"))
-                total_expense += up_amount
+                newamount =total_expense += up_amount
+
 
                     
                         
