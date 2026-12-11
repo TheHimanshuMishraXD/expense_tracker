@@ -55,7 +55,7 @@ while True:
                 found = False
 
                 for expense in expenses:
-                    if expense("name") == search_name.lower():
+                    if expense["name"].lower == search_name.lower():
                         print("expense found!")
                         print("name:", expense["name"])
                         print("amount",expense["amount"])
