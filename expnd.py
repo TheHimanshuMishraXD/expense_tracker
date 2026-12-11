@@ -71,7 +71,7 @@ while True:
                 budget = up_amount
                 print("your budget is updated successfully")
 
-            case 5:
+             case 5:
 
 
                     
