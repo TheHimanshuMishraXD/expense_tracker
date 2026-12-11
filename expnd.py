@@ -60,7 +60,11 @@ while True:
                         print("name:", expense["name"])
                         print("amount",expense["amount"])
                         print("category:", expense["category"])
-                         
+
+                        found = True
+
+                    if found == False:
+                        print("expense not found!") 
 
                     
                         
