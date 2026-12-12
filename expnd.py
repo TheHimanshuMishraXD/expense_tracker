@@ -73,6 +73,12 @@ while True:
 
              case 5:
                 #if u want to delete your expense
+
+                delete = input("enter the expense you want to delete ")
+                found = False
+
+                for expense in expenses:
+                    
                                 
 
 
