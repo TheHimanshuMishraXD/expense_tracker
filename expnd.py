@@ -90,7 +90,13 @@ while True:
                         print("expense not found")
 
 
-                case 6:
+             case 6:
+                    #here u can check your monthly expense
+                    monthly_expense = 0
+
+                    for expense in expenses:
+                        monthly_expense += expense["amount"]
+
 
 
 
