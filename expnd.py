@@ -80,7 +80,11 @@ while True:
                 for expense in expenses:
                     if expense["name"].lower() == delete.lower():
                         expenses.remove(expense)
-                        total_expense -= budget["budget"]
+                        total_expense -= expense["budget"]
+
+                        print("budget deleted successfully")
+
+
                                 
 
 
