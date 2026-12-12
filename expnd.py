@@ -89,7 +89,9 @@ while True:
                     if found == False:
                         print("expense not found")
 
-                        
+
+                case 6:
+
 
 
                                 
