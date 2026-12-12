@@ -96,6 +96,7 @@ while True:
 
                     for expense in expenses:
                         monthly_expense += expense["amount"]
+                        print("here is your total monthly expense:", monthly_expense)
 
 
 
