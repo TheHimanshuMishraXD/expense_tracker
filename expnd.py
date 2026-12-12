@@ -84,6 +84,11 @@ while True:
 
                         print("budget deleted successfully")
 
+                        found = True
+                        break
+                    if found == False:
+                        print("expense not found")
+
 
                                 
 
