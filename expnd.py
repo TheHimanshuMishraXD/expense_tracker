@@ -76,7 +76,7 @@ while True:
 
                 delete = input("enter the expense you want to delete ")
                 found = False
-
+   
                 for expense in expenses:
                     if expense["name"].lower() == delete.lower():
                         expenses.remove(expense)
@@ -97,6 +97,10 @@ while True:
                     for expense in expenses:
                         monthly_expense += expense["amount"]
                         print("here is your total monthly expense:", monthly_expense)
+
+
+             case 7:
+                #here u can check your monthly
 
 
 
