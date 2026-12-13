@@ -76,7 +76,7 @@ while True:
 
                 delete = input("enter the expense you want to delete ")
                 found = False
-   
+     
                 for expense in expenses:
                     if expense["name"].lower() == delete.lower():
                         expenses.remove(expense)
