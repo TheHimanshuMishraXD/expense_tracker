@@ -108,6 +108,9 @@ while True:
 
                     if category in category_report:
                         category_report[category] += amount
+
+                    else:
+                        category_report[category] = amount
                     print("here is your entire category report:",category_report)
 
 
