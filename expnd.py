@@ -102,7 +102,9 @@ while True:
              case 7:
                 #here u can check your monthly
                 category_report = {}
-                
+                for expense in expenses:
+                    category_report += expense["category"]
+
 
 
 
