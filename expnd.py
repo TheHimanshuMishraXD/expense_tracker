@@ -101,6 +101,8 @@ while True:
 
              case 7:
                 #here u can check your monthly
+                category_report = {}
+                
 
 
 
