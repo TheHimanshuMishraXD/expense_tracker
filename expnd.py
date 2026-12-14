@@ -104,6 +104,7 @@ while True:
                 category_report = {}
                 for expense in expenses:
                     category_report += expense["category"]
+                    print(:"here is your entire category report:",category_report)
 
 
 
