@@ -105,8 +105,10 @@ while True:
                 for expense in expenses:
                     category_report += expense["category"]
                     amount = expense["amount"]
-                    
-                    print(:"here is your entire category report:",category_report)
+
+                    if category in category_report:
+                        category_report[category] += amount
+                    print("here is your entire category report:",category_report)
 
 
 
