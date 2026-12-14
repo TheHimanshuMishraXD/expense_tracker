@@ -111,7 +111,7 @@ while True:
 
                     else:
                         category_report[category] = amount
-                    print("here is your entire category report:",category_report)
+                    print("here is your entire category report:")
 
 
 
