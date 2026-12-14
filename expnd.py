@@ -113,6 +113,9 @@ while True:
                         category_report[category] = amount
                     print("here is your entire category report:")
 
+                    for category , amount in category_report.items():
+                        print(category, ":" ,amount)
+
 
 
 
