@@ -116,7 +116,7 @@ while True:
                     for category , amount in category_report.items():
                         print(category, ":" ,amount)
 
-                 
+                  
 
 
 
