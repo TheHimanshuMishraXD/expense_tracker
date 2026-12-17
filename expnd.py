@@ -130,6 +130,7 @@ while True:
              case 9:
                 print("Thank You for visiting our CLI based expense tracker")
                 break
+            
 
 
 
