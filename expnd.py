@@ -12,7 +12,7 @@ while True:
     print("5. Delete Expense")
     print("6. Monthly Expense")
     print("7. Category Report")
-    print("8 budget alert !!")
+    print("8. budget alert !!")
     print("9. Exit")
     choice = int(input("enter your choice"))
     match choice:
