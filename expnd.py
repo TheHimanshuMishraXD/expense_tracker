@@ -117,6 +117,10 @@ while True:
                     for category , amount in category_report.items():
                         print(category, ":" ,amount)
 
+             case 8:
+                
+
+
              case 9:
                 print("Thank You for visiting our CLI based expense tracker")
                 break
