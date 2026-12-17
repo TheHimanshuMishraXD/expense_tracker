@@ -1,6 +1,6 @@
 
 # # here we begin the project 
-from player import notification
+from plyer import notification
 import time
 
 print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
@@ -122,11 +122,14 @@ while True:
 
              case 8:
                 #here you find the budget alert if budget is less then 100
-                    if (budget <= 200):
-                        notification.notify("ALERT !! budget is Too Low")
+                remaning_budget = budget - total_expense
+                if (remaning_budget <= 200):
+                        notification.notify("ALERT !! budget is Too Low ")
+                        notification.notify("remaning budget",remaning_budget)
                     
-                    else:
+                else:
                         notification.notify("hey Enjoy Your Added Budget !!")
+                        notification.notify("remaning budget:",remaning_budget)
                     
 
 
