@@ -12,7 +12,8 @@ while True:
     print("5. Delete Expense")
     print("6. Monthly Expense")
     print("7. Category Report")
-    print("8. Exit")
+    print("8 budget alert !!")
+    print("9. Exit")
     choice = int(input("enter your choice"))
     match choice:
              case 1:
@@ -116,7 +117,7 @@ while True:
                     for category , amount in category_report.items():
                         print(category, ":" ,amount)
 
-             case 8:
+             case 9:
                 print("Thank You for visiting our CLI based expense tracker")
                 break
 

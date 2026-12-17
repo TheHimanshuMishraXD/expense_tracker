@@ -1,0 +1,18 @@
+========== EXPENSE TRACKER ==========
+
+1.  Add Expense
+2.  View All Expenses
+3.  Search Expense
+4.  Update Expense
+5.  Delete Expense
+6.  Update Budget
+7.  Monthly Expense Report
+8.  Category Report
+9.  Sort Expenses
+10. Highest Expense
+11. Budget Alert
+12. Expense Analytics
+13. Export to CSV
+14. Save & Exit
+
+=====================================
