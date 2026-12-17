@@ -118,7 +118,13 @@ while True:
                         print(category, ":" ,amount)
 
              case 8:
-                
+                #here you find the budget alert if budget is less then 100
+                    if (budget == 200){
+                        print("ALERT !! budget is Too Low")
+                    
+                    else:
+                        print("hey Enjoy Your Added Budget !!")
+                    }
 
 
              case 9:
