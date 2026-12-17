@@ -117,7 +117,7 @@ while True:
                         print(category, ":" ,amount)
 
              case 8:
-                print("Thank You for visiting our ")
+                print("Thank You for visiting our CLI based expense tracker")
 
 
 
