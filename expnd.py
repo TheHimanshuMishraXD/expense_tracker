@@ -1,4 +1,7 @@
+
 # # here we begin the project 
+from player import notification
+import time
 
 print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
 budget = int(input("Enter Your Today's Budget:\n"))
@@ -120,17 +123,17 @@ while True:
              case 8:
                 #here you find the budget alert if budget is less then 100
                     if (budget <= 200):
-                        print("ALERT !! budget is Too Low")
+                        notification.notify("ALERT !! budget is Too Low")
                     
                     else:
-                        print("hey Enjoy Your Added Budget !!")
+                        notification.notify("hey Enjoy Your Added Budget !!")
                     
 
 
              case 9:
                 print("Thank You for visiting our CLI based expense tracker")
                 break
-            
+
 
 
 
