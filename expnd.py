@@ -2,6 +2,7 @@
 # # here we begin the project 
 from plyer import notification
 import time
+from datetime import datetime
 
 print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
 budget = int(input("Enter Your Today's Budget:\n"))
@@ -24,10 +25,12 @@ while True:
                  name = input("enter your name:\n")
                  amount = float(input("enter your amount:\n"))
                  category = input("enter your category:\n")
+                 current_date = datetime.now().shrfttime("%d-%M-%Y")
                  expense = {
                      "name" : name,
                      "amount" : amount,
                      "category" : category
+                      "date" 
                  }
                  expenses.append(expense)
                  total_expense += amount
