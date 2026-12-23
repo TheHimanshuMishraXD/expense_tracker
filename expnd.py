@@ -69,7 +69,6 @@ while True:
                         print("name:", expense["name"])
                         print("amount",expense["amount"])
                         print("category:", expense["category"])
-                        print("date:" , expense(datetime))
 
                         found = True
 
