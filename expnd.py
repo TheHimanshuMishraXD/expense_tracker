@@ -136,7 +136,7 @@ while True:
                         notification.notify("remaning budget:",remaning_budget)
                     
                 case 9: 
-                    print("here is your expense and ")
+                    print("here is your expense and you are going to expense this into csv")
 
 
              case 10:
