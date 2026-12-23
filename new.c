@@ -6,7 +6,7 @@ int main() {
     int visited[8] = {0};
 
     for (int i = 0; i < n; i++) {
-        if (visited[i] == 1) continue; // Pehle count ho chuke element ko skip karein
+        if (visited[i] == 1) continue;
 
         int count = 1;
         for (int j = i + 1; j < n; j++) {
