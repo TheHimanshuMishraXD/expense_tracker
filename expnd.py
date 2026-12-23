@@ -140,6 +140,10 @@ while True:
                     if len(expenses) == 0:
                         print("Sorry !! No expense Found !!")
 
+                    else:
+                        with open("expense.csv " , "w" , "newline =") as file:
+                            
+
 
              case 10:
                 print("Thank You for visiting our CLI based expense tracker")
