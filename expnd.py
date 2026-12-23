@@ -3,13 +3,12 @@
 from plyer import notification
 from datetime import datetime
 import time
-from datetime import datetime
 import csv
 print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
 budget = int(input("Enter Your Today's Budget:\n"))
 total_expense = 0
 expenses = []
-current_date = datetime.now().strftime("%d-%m-%y")
+current_date = datetime.now().strftime("%d-%M-%Y")
 while True:
     print("\n1. Add Expense")
     print("2. View All Expenses")
@@ -28,12 +27,12 @@ while True:
                  name = input("enter your name:\n")
                  amount = float(input("enter your amount:\n"))
                  category = input("enter your category:\n")
-                 current_date = datetime.now().shrfttime("%d-%M-%Y")
+                 current_date = datetime.now().strftime("%d-%M-%Y")
                  expense = {
                      "name" : name,
                      "amount" : amount,
-                     "category" : category
-                      "date" 
+                     "category" : category ,
+                      "date"    : current_date
                  }
                  expenses.append(expense)
                  total_expense += amount
@@ -137,13 +136,13 @@ while True:
                         notification.notify("hey Enjoy Your Added Budget !!")
                         notification.notify("remaning budget:",remaning_budget)
                     
-                case 9: 
+             case 9: 
                     print("here is your expense and you are going to expense this into csv")
                     if len(expenses) == 0:
                         print("Sorry !! No expense Found !!")
 
                     else:
-                        with open("expense.csv " , "w" , "newline =") as file:
+                        with open("expense.csv " , "w" , newline ="") as file:
                             writer = csv.DictWriter(
                                     file,
                                     fieldnames=["name","amount","category"]
