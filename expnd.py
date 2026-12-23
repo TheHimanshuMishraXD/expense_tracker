@@ -9,7 +9,7 @@ print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
 budget = int(input("Enter Your Today's Budget:\n"))
 total_expense = 0
 expenses = []
-current_date = datetime.now().strftime("%H-%m-%s")
+current_date = datetime.now().strftime("%d-%m-%y")
 while True:
     print("\n1. Add Expense")
     print("2. View All Expenses")
