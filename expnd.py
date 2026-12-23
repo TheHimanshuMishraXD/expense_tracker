@@ -1,6 +1,7 @@
 
 # # here we begin the project 
 from plyer import notification
+from datetime import datetime
 import time
 from datetime import datetime
 import csv
@@ -8,6 +9,7 @@ print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
 budget = int(input("Enter Your Today's Budget:\n"))
 total_expense = 0
 expenses = []
+current_date =
 while True:
     print("\n1. Add Expense")
     print("2. View All Expenses")
@@ -142,7 +144,13 @@ while True:
 
                     else:
                         with open("expense.csv " , "w" , "newline =") as file:
-                            
+                            writer = csv.DictWriter(
+                                    file,
+                                    fieldnames=["name","amount","category"]
+                            )
+                            writer.writeheader()
+                            writer.writerows(expenses)
+                            print("your expense successfully exported")
 
 
              case 10:
