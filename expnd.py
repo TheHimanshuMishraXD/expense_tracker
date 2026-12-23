@@ -137,6 +137,8 @@ while True:
                     
                 case 9: 
                     print("here is your expense and you are going to expense this into csv")
+                    if len(expenses) == 0:
+                        print("Sorry !! No expense Found !!")
 
 
              case 10:
