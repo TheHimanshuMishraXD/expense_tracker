@@ -145,7 +145,7 @@ while True:
                         with open("expense.csv " , "w" , newline ="") as file:
                             writer = csv.DictWriter(
                                     file,
-                                    fieldnames=["name","amount","category"]
+                                    fieldnames=["name","amount","category","date"]
                             )
                             writer.writeheader()
                             writer.writerows(expenses)
