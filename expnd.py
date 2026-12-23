@@ -3,7 +3,7 @@
 from plyer import notification
 import time
 from datetime import datetime
-
+import csv
 print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
 budget = int(input("Enter Your Today's Budget:\n"))
 total_expense = 0
@@ -17,7 +17,8 @@ while True:
     print("6. Monthly Expense")
     print("7. Category Report")
     print("8. budget alert !!")
-    print("9. Exit")
+    print("9. export your expense to csv")
+    print("10. Exit")
     choice = int(input("enter your choice"))
     match choice:
              case 1:
@@ -134,9 +135,11 @@ while True:
                         notification.notify("hey Enjoy Your Added Budget !!")
                         notification.notify("remaning budget:",remaning_budget)
                     
+                case 9: 
+                    print("here is your expense and ")
 
 
-             case 9:
+             case 10:
                 print("Thank You for visiting our CLI based expense tracker")
                 break
 
