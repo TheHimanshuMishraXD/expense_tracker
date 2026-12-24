@@ -98,7 +98,7 @@ while True:
 
                         found = True
                         break
-                    if found == False:
+                if found == False:
                         print("expense not found")
 
 
