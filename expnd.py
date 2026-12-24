@@ -5,6 +5,7 @@ from datetime import datetime
 import time
 import csv
 import os
+import matplotlib.pylot as plt
 print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
 budget = int(input("Enter Your Today's Budget:\n"))
 total_expense = 0
