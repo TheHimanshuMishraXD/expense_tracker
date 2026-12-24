@@ -1,3 +1,4 @@
 import matploitlib.pylot as plt
 
 categgories = ["Food" , "Travel" , "Shopping"]
+amounts = [500,1000,1500]
