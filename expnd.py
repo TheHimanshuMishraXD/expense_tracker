@@ -162,6 +162,7 @@ while True:
 
                     for expense in expenses:
                         category = expenses["category"]
+                        amount = expenses["amount"]
 
 
              case 11:
