@@ -166,7 +166,10 @@ while True:
 
                         if category in category_report:
                                 category_report[category] += amount
+
+                        else:
                                 category[category_report] = amount
+
 
 
              case 11:
