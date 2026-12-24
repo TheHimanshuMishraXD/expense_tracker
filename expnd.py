@@ -30,7 +30,7 @@ while True:
                  name = input("enter your name:\n")
                  amount = float(input("enter your amount:\n"))
                  category = input("enter your category:\n")
-                 current_date = datetime.now().strftime("%d-%M-%Y")
+                 current_date = datetime.now().strftime("%d-%m-%Y")
                  expense = {
                      "name" : name,
                      "amount" : amount,
