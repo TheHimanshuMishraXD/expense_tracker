@@ -22,7 +22,7 @@ while True:
     print("8. budget alert !!")
     print("9. export your expense to csv")
     print("10. Expense Visualization")
-    print("10. Exit")
+    print("11. Exit")
     choice = int(input("enter your choice"))
     match choice:
              case 1:
