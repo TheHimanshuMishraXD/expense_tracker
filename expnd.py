@@ -113,8 +113,6 @@ while True:
 
              case 7:
                 #here u can check your monthly
-                case 7:
-
                         category_report = {}
 
                         for expense in expenses:
