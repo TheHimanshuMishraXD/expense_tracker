@@ -173,7 +173,7 @@ while True:
                     categories = list(category_report.keys())
                     amount = list(category_report.values())
 
-                    plt.pie()
+                    plt.pie(amounts,labels=categories)
 
 
 
