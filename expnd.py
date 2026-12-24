@@ -160,6 +160,9 @@ while True:
                 else:
                     category_report = {}
 
+                    for expense in expenses:
+                        category = expenses["category"]
+
 
              case 11:
                 print("Thank You for visiting our CLI based expense tracker")
