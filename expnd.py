@@ -151,9 +151,11 @@ while True:
                             writer.writeheader()
                             writer.writerows(expenses)
                             print("your expense successfully exported")
-
-
              case 10:
+                print("here you can visualization")
+
+
+             case 11:
                 print("Thank You for visiting our CLI based expense tracker")
                 break
 
