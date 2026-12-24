@@ -170,6 +170,8 @@ while True:
                         else:
                                 category[category_report] = amount
 
+                    categories = list(category_report.keys())
+
 
 
              case 11:
