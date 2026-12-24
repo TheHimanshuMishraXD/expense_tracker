@@ -165,8 +165,8 @@ while True:
                     category_report = {}
 
                     for expense in expenses:
-                        category = expenses["category"]
-                        amount = expenses["amount"]
+                        category = expense["category"]
+                        amount = expense["amount"]
 
                         if category in category_report:
                                 category_report[category] += amount
