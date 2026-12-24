@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 categgories = ["Food" , "Travel" , "Shopping"]
 amounts = [500,1000,1500]
 
-plt.bar(categgories.amounts)
+plt.bar(categgories,amounts)
 
 plt.title("My Expense Tracker")
 plt.xlabel("categories")
