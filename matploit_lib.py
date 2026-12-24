@@ -1,5 +1,4 @@
-import matploitlib.pylot as plt
-
+import matplotlib.pyplot as plt
 categgories = ["Food" , "Travel" , "Shopping"]
 amounts = [500,1000,1500]
 
