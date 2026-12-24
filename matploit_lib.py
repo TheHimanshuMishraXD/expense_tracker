@@ -6,4 +6,4 @@ amounts = [500,1000,1500]
 plt.bar(categgories.amounts)
 
 plt.title("My Expense Tracker")
-plt.xlabel
+plt.xlabel("categories")
