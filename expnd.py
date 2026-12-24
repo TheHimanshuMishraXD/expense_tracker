@@ -154,6 +154,11 @@ while True:
                             print("your expense successfully exported")
              case 10:
                 print("Expense Visualaization")
+                if len(expenses) == 0:
+                    print("no expense Found")
+
+                else:
+                    category_report = {}
 
 
              case 11:
