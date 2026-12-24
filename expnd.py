@@ -114,7 +114,7 @@ while True:
                 #here u can check your monthly
                 category_report = {}
                 for expense in expenses:
-                    category_report += expense["category"]
+                    category_report = expense["category"]
                     amount = expense["amount"]
 
                     if category in category_report:
