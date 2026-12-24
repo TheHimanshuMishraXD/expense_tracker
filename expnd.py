@@ -113,20 +113,25 @@ while True:
 
              case 7:
                 #here u can check your monthly
-                category_report = {}
-                for expense in expenses:
-                    category_report = expense["category"]
-                    amount = expense["amount"]
+                case 7:
 
-                    if category in category_report:
-                        category_report[category] += amount
+    category_report = {}
 
-                    else:
-                        category_report[category] = amount
-                    print("here is your entire category report:")
+    for expense in expenses:
 
-                    for category , amount in category_report.items():
-                        print(category, ":" ,amount)
+        category = expense["category"]
+        amount = expense["amount"]
+
+        if category in category_report:
+            category_report[category] += amount
+
+        else:
+            category_report[category] = amount
+
+    print("Here is your entire category report:")
+
+    for category, amount in category_report.items():
+        print(category, ":", amount)
 
              case 8:
                 #here you find the budget alert if budget is less then 100
