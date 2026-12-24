@@ -8,3 +8,5 @@ plt.bar(categgories.amounts)
 plt.title("My Expense Tracker")
 plt.xlabel("categories")
 plt.ylabel("Amount in Rs")
+
+plt.show()
