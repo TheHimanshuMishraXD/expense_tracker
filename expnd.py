@@ -153,7 +153,7 @@ while True:
                             writer.writerows(expenses)
                             print("your expense successfully exported")
              case 10:
-                print("here you can visualization")
+                print("Expense Visualaization")
 
 
              case 11:
