@@ -148,7 +148,7 @@ while True:
                         print("Sorry !! No expense Found !!")
 
                     else:
-                        with open("expense.csv " , "w" , newline ="") as file:
+                        with open("expense.csv" , "w" , newline ="") as file:
                             writer = csv.DictWriter(
                                     file,
                                     fieldnames=["name","amount","category","date"]
