@@ -172,7 +172,7 @@ while True:
                                 category_report[category] += amount
 
                         else:
-                                category_report[category] = amount
+                                category_report[categorya] = amount
 
                     categories = list(category_report.keys())
                     amounts = list(category_report.values())
