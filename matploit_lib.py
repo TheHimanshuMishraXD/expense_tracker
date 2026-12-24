@@ -4,3 +4,5 @@ categgories = ["Food" , "Travel" , "Shopping"]
 amounts = [500,1000,1500]
 
 plt.bar(categgories.amounts)
+
+plt.title("My Expense Tracker")
