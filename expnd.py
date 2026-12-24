@@ -6,6 +6,7 @@ import time
 import csv
 import os
 import matplotlib.pyplot as plt
+from playsound import playsound
 print("----------welcome TO Your Expense Tracker - By Himanshu--------------")
 budget = int(input("Enter Your Today's Budget:\n"))
 total_expense = 0
