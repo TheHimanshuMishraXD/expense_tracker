@@ -1,3 +1,3 @@
 import matploitlib.pylot as plt
 
-categgories = ["Food" , "red"]
+categgories = ["Food" , "Travel" , "Shopping"]
