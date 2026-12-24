@@ -175,7 +175,7 @@ while True:
                                 category[category_report] = amount
 
                     categories = list(category_report.keys())
-                    amount = list(category_report.values())
+                    amounts = list(category_report.values())
 
                     plt.pie(amounts,labels=categories , autopct = "%1.1f%%")
                     plt.title("Your Expense Distribution")
