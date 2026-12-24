@@ -1,5 +1,4 @@
-import matploitlib.pylot as plt
-
+import matplotlib.pyplot as plt
 categgories = ["Food" , "Travel" , "Shopping"]
 amounts = [500,1000,1500]
 
@@ -9,4 +8,4 @@ plt.title("My Expense Tracker")
 plt.xlabel("categories")
 plt.ylabel("Amount in Rs")
 
-plt.show()
+plt.show(s)
