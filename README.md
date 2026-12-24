@@ -30,6 +30,7 @@ The project allows users to add, view, search, update, and delete expenses throu
 - Match-Case
 - List Methods
 - String Methods
+- matplotlib - data visual
 
 ## IDE (Where This Project Is Constructed or Maded
 
