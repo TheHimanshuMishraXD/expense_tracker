@@ -164,6 +164,9 @@ while True:
                         category = expenses["category"]
                         amount = expenses["amount"]
 
+                        if category in category_report:
+                                category[category] += amount
+
 
              case 11:
                 print("Thank You for visiting our CLI based expense tracker")
