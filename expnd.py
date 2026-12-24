@@ -180,6 +180,7 @@ while True:
                     plt.pie(amounts,labels=categories , autopct = "%1.1f%%")
                     plt.title("Your Expense Distribution")
                     plt.show()
+                    break
 
 
 
