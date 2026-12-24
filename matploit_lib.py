@@ -1,1 +1,3 @@
-import matploitlib.pylot
+import matploitlib.pylot as plt
+
+categ
