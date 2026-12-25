@@ -13,7 +13,7 @@ total_expense = 0
 expenses = []
 current_date = datetime.now().strftime("%d-%M-%Y")
 while True:
-    print("\n1. Add Expense")
+    print("\n1. Add Expense")      
     print("2. View All Expenses")
     print("3. Search Expense")
     print("4. Update Income")
