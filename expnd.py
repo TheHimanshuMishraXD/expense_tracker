@@ -24,7 +24,7 @@ while True:
     print("9. export your expense to csv")
     print("10. Expense Visualization")
     print("11. Exit")
-    choice = int(input("enter your choice"))
+    choice = int(input("enter your choice"))   
     match choice:
              case 1:
                  #here you add your expense
