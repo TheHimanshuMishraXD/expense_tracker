@@ -61,7 +61,7 @@ while True:
                          print("Total expenses:", len(expenses))
                          print("total amount spent:", total_expense)
                          print("remaning budget:", budget-total_expense)
-
+  
              case 3:
                 #here yo can search your expense guys
                 search_name = input("enter your expense name:\n")
